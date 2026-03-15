@@ -1,5 +1,10 @@
+# IntelliJ
+.idea/
+*.iml
+
 # Default ignored files
 /shelf/
-/.idea/workspace.xml
-# Environment-dependent path to Maven home directory
+workspace.xml
+
+# Maven
 /mavenHomeManager.xml
